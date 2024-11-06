@@ -7,9 +7,12 @@ El objetivo de esta wiki es proporcionar toda la información necesaria acerca d
 
 # Índice
 
-Cada una de las siguientes secciones describe:
+Se puede navegar por cada una de las siguientes secciones específicas:
 
-- [Material necesario]()
-- [Ensamblaje]()
-- [Preparando el Software]()
-- [Programación]()
+- [Material necesario](https://github.com/vtpascual2021/Mecatronica-Proyecto/wiki/1.-Hardware)
+- [Ensamblaje](https://github.com/vtpascual2021/Mecatronica-Proyecto/wiki/1.-Hardware)
+- [Preparando el Software](https://github.com/vtpascual2021/Mecatronica-Proyecto/wiki/2.-Software)
+- [Programación](https://github.com/vtpascual2021/Mecatronica-Proyecto/wiki/2.-Software)
+
+
+> **NOTA** : también se puede navegar por el menú desplegado del lateral derecho de esta página
