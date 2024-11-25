@@ -14,13 +14,15 @@ El chasis del robot fue diseñado y modificado en FreeCAD a partir de un modelo 
 
 A continuación, se presentan imágenes del diseño en FreeCAD mostrando el chasis y sus modificaciones:
 
-- **Vista del diseño base con las orugas ensambladas**:
-  ![Base del Chasis con Orugas](https://github.com/vtpascual2021/Mecatronica-Proyecto/blob/main/figures/base_orugas.png)
-
 - **Detalle de las orugas ensambladas**:
   ![Orugas](https://github.com/vtpascual2021/Mecatronica-Proyecto/blob/main/figures/orugas.png)
 
+
+- **Vista del diseño base con las orugas ensambladas**:
+  ![Base del Chasis con Orugas](https://github.com/vtpascual2021/Mecatronica-Proyecto/blob/main/figures/base_orugas.png)
+
 - **Piezas laterales del chasis**:
+
   ![Enlace Lados](https://github.com/vtpascual2021/Mecatronica-Proyecto/blob/main/figures/enlaze_lados.png)
 
 ---
