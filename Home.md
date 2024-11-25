@@ -18,8 +18,12 @@ Para poder llegar a este resultado se han usado unos componentes específicos, l
 - **Receptor Flysky**: Compatible con el transmisor Flysky, proporciona control remoto inalámbrico.
   - ![Receptor Flysky](https://github.com/vtpascual2021/Mecatronica-Proyecto/blob/main/figures/receptorFlySky.png)
 - **Cámara y transmisor FPV**: Proporciona una vista en primera persona (FPV) en tiempo real, ideal para monitorear el entorno del robot.
+  - ![Cámara FPV](https://github.com/vtpascual2021/Mecatronica-Proyecto/blob/main/figures/camara_fpv.jpeg)
+- **Gafas FPV**: Permiten visualizar el entorno capturado por la cámara FPV en tiempo real.
+  - ![Gafas FPV](https://github.com/vtpascual2021/Mecatronica-Proyecto/blob/main/figures/gafas_fpv.jpeg)
+- **Controlador FPV**: Mando que permite el control preciso del robot y acceso a las funciones del sistema.
+  - ![Mando FPV](https://github.com/vtpascual2021/Mecatronica-Proyecto/blob/main/figures/mando_fpv.jpeg)
 - **(Micro) Bomba de agua**: Usada para el sistema de manejo de líquidos del robot.
-  - [Enlace al producto](https://es.aliexpress.com/item/1005007416493842.html?dp=670e870204e22097e13e2357&cn=ah&aff_fcid=6a3d94f071ef44c3b9879525c956dade-1732532941062-06637-_AnTGXs&tt=CPS_NORMAL&aff_fsk=_AnTGXs&aff_platform=portals-tool&sk=_AnTGXs&aff_trace_key=6a3d94f071ef44c3b9879525c956dade-1732532941062-06637-_AnTGXs&terminal_id=dc75da4f9f8d495c9093020f5cf92c9f&afSmartRedirect=y)
   - ![Bomba de Agua](https://github.com/vtpascual2021/Mecatronica-Proyecto/blob/main/figures/BombaAgua.png)
 - **2 Servo Motores**: Permiten movimientos precisos, como la dirección o el control de sistemas adicionales.
 - **Orugas y chasis personalizado**: Proporcionan tracción y soporte para diferentes tipos de terrenos.
@@ -63,10 +67,13 @@ El sistema de la bomba de agua incluye los siguientes componentes:
 
 - **Manguera de agua**: Tubo flexible para transportar el agua. 
   - [Enlace al producto](https://es.aliexpress.com/item/1005007416493842.html?dp=670e870204e22097e13e2357&cn=ah&aff_fcid=6a3d94f071ef44c3b9879525c956dade-1732532941062-06637-_AnTGXs&tt=CPS_NORMAL&aff_fsk=_AnTGXs&aff_platform=portals-tool&sk=_AnTGXs&aff_trace_key=6a3d94f071ef44c3b9879525c956dade-1732532941062-06637-_AnTGXs&terminal_id=dc75da4f9f8d495c9093020f5cf92c9f&afSmartRedirect=y)
+
   - ![Manguera de Agua](https://github.com/vtpascual2021/Mecatronica-Proyecto/blob/main/figures/manguera.png)
 
 - **Bomba de agua**: Componente eléctrico encargado de mover el agua.
+
   - [Enlace al producto](https://es.aliexpress.com/item/1005007416493842.html?dp=670e870204e22097e13e2357&cn=ah&aff_fcid=6a3d94f071ef44c3b9879525c956dade-1732532941062-06637-_AnTGXs&tt=CPS_NORMAL&aff_fsk=_AnTGXs&aff_platform=portals-tool&sk=_AnTGXs&aff_trace_key=6a3d94f071ef44c3b9879525c956dade-1732532941062-06637-_AnTGXs&terminal_id=dc75da4f9f8d495c9093020f5cf92c9f&afSmartRedirect=y)
+
   - ![Bomba de Agua](https://github.com/vtpascual2021/Mecatronica-Proyecto/blob/main/figures/BombaAgua.png)
 
 ### Especificaciones
@@ -83,13 +90,27 @@ Para el control remoto, se utilizó un receptor **FS-iA6 Flysky**, compatible co
 - **Receptor Flysky FS-iA6**: [Enlace al producto](https://es.aliexpress.com/item/1005006134347631.html?spm=a2g0o.order_list.order_list_main.11.21ef194dMDfBrw&gatewayAdapt=glo2esp)
 - ![Receptor Flysky](https://github.com/vtpascual2021/Mecatronica-Proyecto/blob/main/figures/receptorFlySky.png)
 
-### Especificaciones
 
-- Protocolo: AFHDS de 2,4 GHz.
-- Alcance: Hasta 500 metros en línea de vista.
+## Sistema FPV
+
+El sistema FPV (First Person View) del robot incluye una cámara, un transmisor y un conjunto de gafas para la visualización en tiempo real:
+
+1. **Cámara FPV**:
+   - Captura el entorno en tiempo real.
+   - Incluye un transmisor de señal inalámbrico.
+   - ![Cámara FPV](https://github.com/vtpascual2021/Mecatronica-Proyecto/blob/main/figures/camara_fpv.jpeg)
+
+2. **Gafas FPV**:
+   - Reciben la señal de video y permiten visualizar el entorno como si estuvieras dentro del robot.
+   - Compatibles con múltiples frecuencias FPV.
+   - ![Gafas FPV](https://github.com/vtpascual2021/Mecatronica-Proyecto/blob/main/figures/gafas_fpv.jpeg)
+
+3. **Controlador FPV**:
+   - Permite manejar los movimientos del robot y controlar las funciones del sistema.
+   - ![Mando FPV](https://github.com/vtpascual2021/Mecatronica-Proyecto/blob/main/figures/mando_fpv.jpeg)
 
 ---
 
 ## Conclusión
 
-El diseño final del robot combina componentes de calidad y modificaciones personalizadas para adaptarse a nuestro objetivo principal: un prototipo funcional capaz de desplazarse en terrenos variados y realizar tareas específicas, como la manipulación de líquidos mediante la bomba de agua. La documentación incluye enlaces a los materiales, planos de diseño y especificaciones técnicas para facilitar su replicación.
+El diseño final del robot combina componentes de calidad y modificaciones personalizadas para adaptarse a nuestro objetivo principal: un prototipo funcional capaz de desplazarse en terrenos variados y realizar tareas específicas, como la manipulación de líquidos mediante la bomba de agua. Adicionalmente, el sistema FPV integrado proporciona una experiencia inmersiva y una mejor operatividad en tiempo real. La documentación incluye enlaces a los materiales, planos de diseño y especificaciones técnicas para facilitar su replicación.
