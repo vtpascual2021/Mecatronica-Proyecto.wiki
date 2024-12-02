@@ -151,15 +151,15 @@
 </div>
 
 <div align=center>
- <a href="https://github.com/vtpascual2021" target="_blank"><img src="https://img.shields.io/static/v1?style=for-the-badge&message=GitHub&color=181717&logo=GitHub&logoColor=FFFFFF&label=" alt="GitHub vtpascual2021" /></a>
- <a href="https://github.com/jfisher2021" target="_blank"><img src="https://img.shields.io/static/v1?style=for-the-badge&message=GitHub&color=181717&logo=GitHub&logoColor=FFFFFF&label=" alt="GitHub jfisher2021" /></a>
- <a href="https://github.com/GuilleAQ" target="_blank"><img src="https://img.shields.io/static/v1?style=for-the-badge&message=GitHub&color=181717&logo=GitHub&logoColor=FFFFFF&label=" alt="GitHub GuilleAQ" /></a>
- <a href="https://github.com/andoniroldan" target="_blank"><img src="https://img.shields.io/static/v1?style=for-the-badge&message=GitHub&color=181717&logo=GitHub&logoColor=FFFFFF&label=" alt="GitHub andoniroldan" /></a>
+ <a href="https://github.com/vtpascual2021" target="_blank"><img src="https://img.icons8.com/bubbles/50/000000/github.png" alt="vtpascual2021" /></a>
+ <a href="https://github.com/jfisher2021" target="_blank"><img src="https://img.icons8.com/bubbles/50/000000/github.png" alt="jfisher2021" /></a>
+ <a href="https://github.com/GuilleAQ" target="_blank"><img src="https://img.icons8.com/bubbles/50/000000/github.png" alt="GuilleAQ" /></a>
+ <a href="https://github.com/andoniroldan" target="_blank"><img src="https://img.icons8.com/bubbles/50/000000/github.png" alt="andoniroldan" /></a>
  <br>
- <a href="https://www.linkedin.com/in/vera-pascual-guijarro-9325322a6/" target="_blank"><img src="https://img.shields.io/static/v1?style=for-the-badge&message=LinkedIn&color=0A66C2&logo=LinkedIn&logoColor=FFFFFF&label=" alt="LinkedIn Vera Pascual" /></a>
- <a href="https://www.linkedin.com/in/antonio-roldan-sandua-738654255/" target="_blank"><img src="https://img.shields.io/static/v1?style=for-the-badge&message=LinkedIn&color=0A66C2&logo=LinkedIn&logoColor=FFFFFF&label=" alt="LinkedIn Antonio Roldan" /></a>
- <a href="https://www.linkedin.com/in/jonathan-fisher-a014121a4/" target="_blank"><img src="https://img.shields.io/static/v1?style=for-the-badge&message=LinkedIn&color=0A66C2&logo=LinkedIn&logoColor=FFFFFF&label=" alt="LinkedIn Jonathan Fisher" /></a>
- <a href="https://www.linkedin.com/in/guillermo-alcocer-quesada/" target="_blank"><img src="https://img.shields.io/static/v1?style=for-the-badge&message=LinkedIn&color=0A66C2&logo=LinkedIn&logoColor=FFFFFF&label=" alt="LinkedIn Guillermo Alcocer" /></a>
+ <a href="https://www.linkedin.com/in/vera-pascual-guijarro-9325322a6/" target="_blank"><img src="https://img.icons8.com/bubbles/50/000000/linkedin.png" alt="LinkedIn Vera Pascual" /></a>
+ <a href="https://www.linkedin.com/in/antonio-roldan-sandua-738654255/" target="_blank"><img src="https://img.icons8.com/bubbles/50/000000/linkedin.png" alt="LinkedIn Antonio Roldan" /></a>
+ <a href="https://www.linkedin.com/in/jonathan-fisher-a014121a4/" target="_blank"><img src="https://img.icons8.com/bubbles/50/000000/linkedin.png" alt="LinkedIn Jonathan Fisher" /></a>
+ <a href="https://www.linkedin.com/in/guillermo-alcocer-quesada/" target="_blank"><img src="https://img.icons8.com/bubbles/50/000000/linkedin.png" alt="LinkedIn Guillermo Alcocer" /></a>
 </div>
 
 </div>
