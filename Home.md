@@ -152,22 +152,14 @@
 
 <div align=center>
  <a href="https://github.com/vtpascual2021" target="_blank"><img src="https://img.icons8.com/bubbles/50/000000/github.png" alt="vtpascual2021" /></a>
- <br>Vera Pascual
  <a href="https://github.com/jfisher2021" target="_blank"><img src="https://img.icons8.com/bubbles/50/000000/github.png" alt="jfisher2021" /></a>
- <br>Jonathan Fisher
  <a href="https://github.com/GuilleAQ" target="_blank"><img src="https://img.icons8.com/bubbles/50/000000/github.png" alt="GuilleAQ" /></a>
- <br>Guillermo Alcocer
  <a href="https://github.com/andoniroldan" target="_blank"><img src="https://img.icons8.com/bubbles/50/000000/github.png" alt="andoniroldan" /></a>
- <br>Andoni Roldan
  <br>
  <a href="https://www.linkedin.com/in/vera-pascual-guijarro-9325322a6/" target="_blank"><img src="https://img.icons8.com/bubbles/50/000000/linkedin.png" alt="LinkedIn Vera Pascual" /></a>
- <br>Vera Pascual
  <a href="https://www.linkedin.com/in/antonio-roldan-sandua-738654255/" target="_blank"><img src="https://img.icons8.com/bubbles/50/000000/linkedin.png" alt="LinkedIn Antonio Roldan" /></a>
- <br>Antonio Roldan
  <a href="https://www.linkedin.com/in/jonathan-fisher-a014121a4/" target="_blank"><img src="https://img.icons8.com/bubbles/50/000000/linkedin.png" alt="LinkedIn Jonathan Fisher" /></a>
- <br>Jonathan Fisher
  <a href="https://www.linkedin.com/in/guillermo-alcocer-quesada/" target="_blank"><img src="https://img.icons8.com/bubbles/50/000000/linkedin.png" alt="LinkedIn Guillermo Alcocer" /></a>
- <br>Guillermo Alcocer
 </div>
 
 </div>
