@@ -28,12 +28,15 @@
 
 <div align="left">
 
+```markdown
 ```js
 /**
  * 
  * Proyecto Mecatrónica
  *
  * @constructor
+ * 
+ * @param {string} Equipo - Vera, Jonathan, Guillermo, Andoni.
  * @param {string} ubicacion - Virtual, global.
  * @param {string} idiomas - Español, Inglés.
  * @param {string} objetivo - Facilitar el aprendizaje de sistemas mecatrónicos.
