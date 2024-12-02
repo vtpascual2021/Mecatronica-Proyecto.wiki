@@ -126,7 +126,24 @@
   </blockquote>
 </details>
 
+
+<details>
+    <summary>Creditos</summary>
+    <br>
+    <blockquote>
+        Este proyecto ha sido posible gracias a los siguientes recursos:
+        <br><br>
+        <a href="https://github.com/10Kartik">Readme con el cual nos inspiramos para hacer la Wiki.</a>
+        <br>
+        <a href="https://www.thingiverse.com/thing:1453284">Chasis de Robot con Orugas Impresas en 3D</a>
+        <br>
+        <a href="https://www.instructables.com/Chasis-De-Robot-Con-Orugas-Impresas-En-3D/">Guía detallada del chasis</a>
+    </blockquote>
 </details>
+
+
+</details>
+
 
 ![Rabajo](https://github.com/vtpascual2021/Mecatronica-Proyecto/blob/main/figures/Rabajo.jpeg)
 
