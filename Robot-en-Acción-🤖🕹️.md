@@ -8,3 +8,6 @@ Los primeros Dias probamos simplemente el robot con los propios controladores de
 
 
 
+
+https://github.com/user-attachments/assets/2386b2df-cbce-4025-8970-daad99ffa3f0
+
