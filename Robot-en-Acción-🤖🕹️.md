@@ -15,7 +15,7 @@ https://github.com/user-attachments/assets/2386b2df-cbce-4025-8970-daad99ffa3f0
 
 Decidimos quedar un dia para programar el robot y empezar a hacer pruebas con el. Nos dividimos en dos grupos, uno que se encargaria de la programacion y otro que se encargaria de la parte mecanica del robot. 
 
-<img src="https://github.com/vtpascual2021/Mecatronica-Proyecto/blob/main/figures/Ensamblando.jpeg" alt="Ensamblaje del robot" width="500" height="400"/>
+<img src="https://github.com/vtpascual2021/Mecatronica-Proyecto/blob/main/figures/Ensamblando.jpeg" alt="Ensamblaje del robot" width="400" height="600"/>
 
 Aqui se nos puede ver programando el robot y haciendo pruebas con el. 
 
