@@ -74,6 +74,11 @@ La primera aproximación de la tapa que ideamos fue la siguiente:
 
 ![Tapa](https://github.com/user-attachments/assets/a96bf769-3ad5-4e63-9b6c-22f293a84bc3)
 
+Al ensamblarse, el resultado era el siguiente:
+
+![imagen](https://github.com/user-attachments/assets/31ebd7ac-b9ae-484a-b840-ba345981f981)
+
+
 #### DISEÑO FINAL
 
 Sin embargo, debido a complicaciones a la hora de imprimir, tuvimos que redimensionar ambas. Ahora, en vez de ser piezas alargadas donde los componentes irian atornillados ' *en serie* ' , lo diseñamos para que las placas fuesen ' *en paralelo* ' . Además, también integramos un soporte para la cámara.
