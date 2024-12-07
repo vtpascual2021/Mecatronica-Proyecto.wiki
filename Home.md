@@ -1,7 +1,7 @@
-<h1 align="center"><b>Hola, Somos Los XXXXXXX  </b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
+<h1 align="center"><b>Hola, bienvenid@ a nuestra Wiki ! </b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
 <!--  -->
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&size=25&pause=1000&color=6085F7&background=63CDFF00&center=true&vCenter=true&random=true&width=435&lines=El+mejor+robot+Bombero🔥👨🏻‍🚒;Los+mejores+ingenieros🧑‍💻;El+R2D2+Si+tuviera+agua🚀)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&size=25&pause=1000&color=6085F7&background=63CDFF00&center=true&vCenter=true&random=true&width=435&lines=El+robot+Bombero🔥👨🏻‍🚒)](https://git.io/typing-svg)
 
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
