@@ -52,6 +52,42 @@ Las orugas fueron redimensionadas y adaptadas para mejorar su funcionalidad en t
 
 ---
 
+## Base del robot
+
+Para que las placas del robot (así como la batería) estén sujetas al mismo, se ha diseñado una base sobre la que atornillarlas.
+
+A lo largo del desarrollo del proyecto, hicimos varios diseños:
+
+#### PRIMER DISEÑO
+
+En este primer diseño, basándonos en las medidas del Arduino UNO y del controlador, hicimos una base de dimension el chasis del robot con los agujeros pertinentes.
+
+![Boceto base](https://github.com/vtpascual2021/Mecatronica-Proyecto/blob/main/figures/vista_base.png)
+
+![Primer diseño](https://github.com/user-attachments/assets/2ca2f379-a07f-43fd-9511-214d587b6da8)
+
+Además de diseñar una base, pensamos también en fabricar una tapa para cubir los comoponentes y que estos no estuviesen expuestos. Para ello, diseñamos también una visagra:
+
+![](https://github.com/user-attachments/assets/7f94253c-7806-43cb-9c9b-d512f7750689)
+
+La primera aproximación de la tapa que ideamos fue la siguiente:
+
+![Tapa](https://github.com/user-attachments/assets/a96bf769-3ad5-4e63-9b6c-22f293a84bc3)
+
+
+Sin embargo, debido a complicaciones a la hora de imprimir, tuvimos que redimensionar ambas. Ahora, en vez de ser piezas alargadas donde los componentes irian atornillados ' *en serie* ' , lo diseñamos para que las placas fuesen ' *en paralelo* ' . Además, también integramos un soporte para la cámara.
+
+
+![imagen](https://github.com/user-attachments/assets/a376bca9-9af3-45ae-88fc-aa3b941ea1bd)
+
+
+Al final, el resultado es el siguiente:
+
+![imagen](https://github.com/user-attachments/assets/f400d236-92bc-4bbd-b8b7-1f7d4824d1e4)
+
+![imagen](https://github.com/user-attachments/assets/634712f4-c148-45b0-ac21-d27243013c09)
+
+
 ## Acotaciones y Piezas Individuales
 
 A continuación, se presenta un listado de las piezas modificadas o diseñadas desde cero en FreeCAD junto con sus acotaciones principales:
