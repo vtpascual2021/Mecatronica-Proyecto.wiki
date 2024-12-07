@@ -117,6 +117,4 @@ A continuación, se presenta un listado de las piezas modificadas o diseñadas d
 
 Los archivos editables y finales del diseño en FreeCAD están disponibles en el repositorio del proyecto:
 
-- [Archivos FreeCAD en GitHub](https://github.com/vtpascual2021/Mecatronica-Proyecto/tree/main/freecad)
-
-Con este diseño y las modificaciones realizadas, se garantiza una estructura funcional y adaptable para el robot, optimizada para los componentes especificados.
+- [Archivos FreeCAD en GitHub](https://github.com/vtpascual2021/Mecatronica-Proyecto/tree/main/piezas/base)
