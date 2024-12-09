@@ -38,6 +38,8 @@
 </div>
 </details>
 
+
+<details>
 <summary>Programación</summary>
 <div align="center">
     <kbd>
