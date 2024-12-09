@@ -13,7 +13,7 @@
 
 <div align="center">
 
-![jungla_coche_arriba](https://github.com/user-attachments/assets/68395002-d62f-4faf-b578-8887ad362b69)
+![jungla_coche_abajo](https://github.com/user-attachments/assets/cc0ea436-0012-465e-bccb-70548abdec9f)
 
 <details>
 <summary>Index</summary>
@@ -135,7 +135,8 @@
 
 </details>
 
-![jungla_coche_abajo](https://github.com/user-attachments/assets/cc0ea436-0012-465e-bccb-70548abdec9f)
+![jungla_coche_arriba](https://github.com/user-attachments/assets/68395002-d62f-4faf-b578-8887ad362b69)
+
 
 </div>
 
