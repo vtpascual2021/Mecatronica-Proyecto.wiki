@@ -21,40 +21,6 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&size=25&duration=3000&pause=100&color=6085F7&background=63CDFF00&center=true&vCenter=true&random=true&width=435&lines=Ingenieros;Pasi%C3%B3n;Programaci%C3%B3n;Rob%C3%B3tica)](https://git.io/typing-svg)
 
 <details>
-<summary>About Us</summary>
-
-[//]: # (You must have a lf before the markdown element when inside a block for it to work: https://stackoverflow.com/questions/29368902/how-can-i-wrap-my-markdown-in-an-html-div)
-
-<div align="left">
-
-```markdown
-```js
-/**
- * 
- * Proyecto Mecatrónica
- *
- * @constructor
- * 
- * @param {string} Equipo - Vera, Jonathan, Guillermo, Andoni.
- * @param {string} ubicacion - Virtual, global.
- * @param {string} idiomas - Español, Inglés.
- * @param {string} objetivo - Facilitar el aprendizaje de sistemas mecatrónicos.
- * @param {string} enfoque - Hardware y software para principiantes y expertos.
- * @param {string} intereses - Educación, tecnología y accesibilidad.
- * @param {string} contacto - Proyecto abierto a colaboraciones y sugerencias.
- *
- * @throws {Error} La innovación siempre es bienvenida.
- *
- * @returns {Object} Comunidad activa y conocimiento.
- *
- */
-```
-
-</div>
-
-</details>
-
-<details>
 <summary>Material necesario</summary>
 <div align="center">
     <kbd>
@@ -117,6 +83,39 @@
   </blockquote>
 </details>
 
+<details>
+<summary>About Us</summary>
+
+[//]: # (You must have a lf before the markdown element when inside a block for it to work: https://stackoverflow.com/questions/29368902/how-can-i-wrap-my-markdown-in-an-html-div)
+
+<div align="left">
+
+```markdown
+```js
+/**
+ * 
+ * Proyecto Mecatrónica
+ *
+ * @constructor
+ * 
+ * @param {string} Equipo - Vera, Jonathan, Guillermo, Andoni.
+ * @param {string} ubicacion - Virtual, global.
+ * @param {string} idiomas - Español, Inglés.
+ * @param {string} objetivo - Facilitar el aprendizaje de sistemas mecatrónicos.
+ * @param {string} enfoque - Hardware y software para principiantes y expertos.
+ * @param {string} intereses - Educación, tecnología y accesibilidad.
+ * @param {string} contacto - Proyecto abierto a colaboraciones y sugerencias.
+ *
+ * @throws {Error} La innovación siempre es bienvenida.
+ *
+ * @returns {Object} Comunidad activa y conocimiento.
+ *
+ */
+```
+
+</div>
+
+</details>
 
 <details>
     <summary>Creditos</summary>
