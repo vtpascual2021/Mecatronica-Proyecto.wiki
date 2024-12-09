@@ -38,16 +38,6 @@
 </div>
 </details>
 
-<details>
-<summary>Preparando el Software</summary>
-<div align="center">
-    <kbd>
-        <a href="https://github.com/vtpascual2021/Mecatronica-Proyecto/wiki/2.-Software">Preparando el Software</a>
-    </kbd>
-</div>
-</details>
-
-<details>
 <summary>Programación</summary>
 <div align="center">
     <kbd>
