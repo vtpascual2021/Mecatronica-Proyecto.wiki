@@ -26,18 +26,14 @@
     <kbd>
         <a href="https://github.com/vtpascual2021/Mecatronica-Proyecto/wiki/1.-Hardware">Material necesario</a>
     </kbd>
-
-    <kbd>
-        <a href="https://github.com/vtpascual2021/Mecatronica-Proyecto/wiki/3.-FreeCad-Robot">Diseños en FreeCAD</a>
-    </kbd>
 </div>
 </details>
 
 <details>
-<summary>Ensamblaje</summary>
+<summary>Estructura del Robot</summary>
 <div align="center">
     <kbd>
-        <a href="https://github.com/vtpascual2021/Mecatronica-Proyecto/wiki/1.-Hardware">Ensamblaje</a>
+        <a href="https://github.com/vtpascual2021/Mecatronica-Proyecto/wiki/3.-FreeCad-Robot">Diseños en FreeCAD</a>
     </kbd>
 </div>
 </details>
