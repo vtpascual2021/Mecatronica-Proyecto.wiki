@@ -13,8 +13,7 @@
 
 <div align="center">
 
-
-![Rarriba](https://github.com/vtpascual2021/Mecatronica-Proyecto/blob/main/figures/Rarriba.jpeg)
+![jungla_coche_arriba](https://github.com/user-attachments/assets/68395002-d62f-4faf-b578-8887ad362b69)
 
 <details>
 <summary>Index</summary>
@@ -136,17 +135,15 @@
 
 </details>
 
-
-![Rabajo](https://github.com/vtpascual2021/Mecatronica-Proyecto/blob/main/figures/Rabajo.jpeg)
-
+![jungla_coche_abajo](https://github.com/user-attachments/assets/cc0ea436-0012-465e-bccb-70548abdec9f)
 
 </div>
 
 <div align=center>
  <a href="https://github.com/vtpascual2021" target="_blank"><img src="https://img.icons8.com/bubbles/50/000000/github.png" alt="vtpascual2021" /></a>
+ <a href="https://github.com/andoniroldan" target="_blank"><img src="https://img.icons8.com/bubbles/50/000000/github.png" alt="andoniroldan" /></a>
  <a href="https://github.com/jfisher2021" target="_blank"><img src="https://img.icons8.com/bubbles/50/000000/github.png" alt="jfisher2021" /></a>
  <a href="https://github.com/GuilleAQ" target="_blank"><img src="https://img.icons8.com/bubbles/50/000000/github.png" alt="GuilleAQ" /></a>
- <a href="https://github.com/andoniroldan" target="_blank"><img src="https://img.icons8.com/bubbles/50/000000/github.png" alt="andoniroldan" /></a>
  <br>
  <a href="https://www.linkedin.com/in/vera-pascual-guijarro-9325322a6/" target="_blank"><img src="https://img.icons8.com/bubbles/50/000000/linkedin.png" alt="LinkedIn Vera Pascual" /></a>
  <a href="https://www.linkedin.com/in/antonio-roldan-sandua-738654255/" target="_blank"><img src="https://img.icons8.com/bubbles/50/000000/linkedin.png" alt="LinkedIn Antonio Roldan" /></a>
