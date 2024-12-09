@@ -26,6 +26,10 @@
     <kbd>
         <a href="https://github.com/vtpascual2021/Mecatronica-Proyecto/wiki/1.-Hardware">Material necesario</a>
     </kbd>
+
+    <kbd>
+        <a href="https://github.com/vtpascual2021/Mecatronica-Proyecto/wiki/3.-FreeCad-Robot">Diseños en FreeCAD</a>
+    </kbd>
 </div>
 </details>
 
