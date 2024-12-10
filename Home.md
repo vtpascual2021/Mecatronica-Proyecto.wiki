@@ -9,7 +9,7 @@
 
 # Índice
 
-> **NOTA** : también se puede navegar por el menú desplegado del lateral derecho de esta página
+> **NOTA** : también se puede navegar por el menú desplegable del lateral derecho de esta página
 
 <div align="center">
 
