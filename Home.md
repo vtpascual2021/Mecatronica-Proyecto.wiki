@@ -117,6 +117,8 @@
         <br><br>
         <a href="https://github.com/10Kartik">Readme con el cual nos inspiramos para hacer la Wiki.</a>
         <br>
+        <a href="https://github.com/srobledo2021"> Sergio Robledo nos imprimió todas las piezas.</a>
+        <br>
         <a href="https://www.thingiverse.com/thing:1453284">Chasis de Robot con Orugas Impresas en 3D</a>
         <br>
         <a href="https://www.instructables.com/Chasis-De-Robot-Con-Orugas-Impresas-En-3D/">Guía detallada del chasis</a>
