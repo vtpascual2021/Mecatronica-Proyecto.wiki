@@ -72,8 +72,8 @@
   <summary>Quote</summary>
   <br>
   <blockquote>
-    “A bug is never just a mistake. It represents something bigger. An error of thinking. That makes you who you are.”
-    <br><strong>Mr. Robot - Elliot Alderson</strong>
+    “The best way to predict the future is to invent it”
+    <br><strong> Alan Kay </strong>
   </blockquote>
 </details>
 
