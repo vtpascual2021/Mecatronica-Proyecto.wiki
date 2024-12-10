@@ -13,7 +13,9 @@
 
 <div align="center">
 
-<img src="https://github.com/user-attachments/assets/cc0ea436-0012-465e-bccb-70548abdec9f" alt="jungla_coche_abajo" width="700" height="400">
+<img src="https://github.com/user-attachments/assets/3c25746f-b50b-46cb-a74d-83aa5f17a166" alt="jungla_coche_abajo" width="700" height="400">
+
+
 
 <details>
 <summary>Índice</summary>
@@ -129,7 +131,7 @@
 </details>
 
 
-<img src="https://github.com/user-attachments/assets/68395002-d62f-4faf-b578-8887ad362b69" alt="jungla_coche_abajo" width="700" height="400">
+<img src="https://github.com/user-attachments/assets/305f05b6-b9e7-4d73-b4be-0516b58f27d5" alt="jungla_coche_abajo" width="700" height="400">
 
 
 </div>
