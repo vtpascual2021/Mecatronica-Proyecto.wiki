@@ -41,10 +41,28 @@
 </details>
 
 <details>
-<summary>Estructura del Robot</summary>
+<summary>Diseño en FreeCAD</summary>
 <div align="center">
     <kbd>
-        <a href="https://github.com/vtpascual2021/Mecatronica-Proyecto/wiki/3.-FreeCad-Robot">Diseños en FreeCAD</a>
+        <a href="https://github.com/vtpascual2021/Mecatronica-Proyecto/wiki/3.-Dise%C3%B1o-en-FreeCad">Diseño en FreeCAD</a>
+    </kbd>
+</div>
+</details>
+
+<details>
+<summary>Montaje</summary>
+<div align="center">
+    <kbd>
+        <a href="https://github.com/vtpascual2021/Mecatronica-Proyecto/wiki/4.-Montaje">Montaje</a>
+    </kbd>
+</div>
+</details>
+
+<details>
+<summary>Robot en Acción</summary>
+<div align="center">
+    <kbd>
+        <a href="https://github.com/vtpascual2021/Mecatronica-Proyecto/wiki/5.-Robot-en-Acci%C3%B3n-%F0%9F%A4%96%F0%9F%95%B9%EF%B8%8F">Robot en Acción</a>
     </kbd>
 </div>
 </details>
