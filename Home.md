@@ -107,7 +107,7 @@
  *
  * @constructor
  * 
- * @param {string} Equipo - Vera, Jonathan, Guillermo, Antonio.
+ * @param {string} equipo - Vera, Jonathan, Guillermo, Antonio.
  * @param {string} ubicacion - Virtual, global.
  * @param {string} idiomas - Español, Inglés.
  * @param {string} objetivo - Facilitar el aprendizaje de sistemas mecatrónicos.
