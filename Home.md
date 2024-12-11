@@ -20,7 +20,7 @@
 <details>
 <summary>Índice</summary>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&size=25&duration=3000&pause=100&color=6085F7&background=63CDFF00&center=true&vCenter=true&random=true&width=435&lines=Ingenieros;Pasi%C3%B3n;Programaci%C3%B3n;Rob%C3%B3tica)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&size=25&duration=3000&pause=100&color=6085F7&background=63CDFF00&center=true&vCenter=true&random=true&width=435&lines=Ingeniería;Pasi%C3%B3n;Programaci%C3%B3n;Rob%C3%B3tica)](https://git.io/typing-svg)
 
 <details>
 <summary>Hardware</summary>
