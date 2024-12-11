@@ -68,10 +68,10 @@
 </details>
 
 <details>
-    <summary>Programming Languages</summary>
+    <summary>Lenguajes de Programación</summary>
     <br>
     <p align="center">
-        <kbd>Programming Languages</kbd>
+        <kbd>Lenguajes de Programación </kbd>
         <br><br>
         <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" alt="Arduino" title="Arduino"/>
         <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++" title="C++"/>
@@ -79,9 +79,9 @@
 </details>
 
 <details>
-    <summary>Open Source Contributions</summary>
+    <summary>Contribuciones Open Source</summary>
     <br>
-    <p>Anyone interested in contributing is free to do so. Please contact any of the organizers of this repository: Jonathan Fisher, Guillermo Alcocer, Antonio Roldan, or Vera Teresa Pacual.</p>
+    <p>Cualquier persona interesada en contribuir es libre de hacerlo. Por favor, contacta a cualquiera de los organizadores de este repositorio: Jonathan Fisher, Guillermo Alcocer, Antonio Roldán o Vera Teresa Pascual.</p>
 </details>
 
 <details>
@@ -127,7 +127,7 @@
 </details>
 
 <details>
-    <summary>Creditos</summary>
+    <summary>Créditos</summary>
     <br>
     <blockquote>
         Este proyecto ha sido posible gracias a los siguientes recursos:
