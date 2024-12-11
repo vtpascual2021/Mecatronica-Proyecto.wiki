@@ -32,7 +32,7 @@
 </details>
 
 <details>
-<summary>Programación</summary>
+<summary>Software</summary>
 <div align="center">
     <kbd>
         <a href="https://github.com/vtpascual2021/Mecatronica-Proyecto/wiki/2.-Software">Software</a>
