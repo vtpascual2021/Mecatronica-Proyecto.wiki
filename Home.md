@@ -23,7 +23,7 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&size=25&duration=3000&pause=100&color=6085F7&background=63CDFF00&center=true&vCenter=true&random=true&width=435&lines=Ingenieros;Pasi%C3%B3n;Programaci%C3%B3n;Rob%C3%B3tica)](https://git.io/typing-svg)
 
 <details>
-<summary>Material necesario</summary>
+<summary>Hardware</summary>
 <div align="center">
     <kbd>
         <a href="https://github.com/vtpascual2021/Mecatronica-Proyecto/wiki/1.-Hardware">Material necesario</a>
@@ -65,7 +65,7 @@
 <details>
     <summary>Open Source Contributions</summary>
     <br>
-    <p>Anyone interested in contributing is free to do so. Please contact any of the organizers of this repository: Jonathan Fisher, Guillermo Alcocer, Andoni Roldan, or Vera Teresa Pacual.</p>
+    <p>Anyone interested in contributing is free to do so. Please contact any of the organizers of this repository: Jonathan Fisher, Guillermo Alcocer, Antonio Roldan, or Vera Teresa Pacual.</p>
 </details>
 
 <details>
