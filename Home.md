@@ -85,7 +85,6 @@
 <div align="left">
 
 ```markdown
-```js
 /**
  * 
  * Proyecto Mecatrónica
